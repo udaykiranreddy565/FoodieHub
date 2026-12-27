@@ -1,16 +1,64 @@
-# React + Vite
+# 🍜 FoodieHub – Japanese Restaurant Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FoodieHub is a modern Japanese restaurant food ordering website built using React and Vite. It offers a simple and responsive interface where users can explore Japanese dishes, add items to their cart, and place orders.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🏠 Attractive homepage with Japanese restaurant theme
+- 🍱 Browse Japanese food items across different categories
+- 🔍 Search and filter food items
+- 🛒 Add and remove items from the shopping cart
+- 💰 Automatic cart total calculation
+- 📦 Checkout with customer details and address validation
+- 🧾 Order history page
+- 📱 Responsive design for desktop and mobile
+- 💾 Cart and order data saved using Local Storage
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- Context API
+- Local Storage
+- Vite
+- Git and GitHub
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/udaykiranreddy565/FoodieHub.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd FoodieHub
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal to view FoodieHub.
+
+## 📂 Project Structure
+
+```text
+FoodieHub/
+├── public/
+│  
