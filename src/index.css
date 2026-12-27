@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary: #B3121F;
+  --primary-dark: #850C16;
+  --primary-light: #E0B64A;
+  --accent: #D4A937;
+  --background: #0C0A09;
+  --surface: #181412;
+  --surface-light: #27201C;
+  --text: #F7EFE0;
+  --text-muted: #BDB09B;
+  --white: #FFFFFF;
+  --border: #4A3B1E;
+
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background: var(--background);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Yuji Syuku', serif;
+}
+
+button, input, textarea, select {
+  font-family: 'Poppins', sans-serif;
+}
